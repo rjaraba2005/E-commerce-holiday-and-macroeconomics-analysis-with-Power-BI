@@ -1,0 +1,2 @@
+ALTER TABLE dbo.DimCountryGDP
+ADD CountryCode VARCHAR(10) NULL;
